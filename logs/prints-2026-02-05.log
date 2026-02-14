@@ -1,0 +1,7 @@
+12:01:54.077 [main] DEBUG stepDefinations.LoginStep - Dropdown is selected₹60 - ₹70
+12:02:00.105 [main] DEBUG stepDefinations.LoginStep - BETWEEN STARTED
+12:02:00.120 [main] DEBUG stepDefinations.LoginStep - BETWEEN ENDED
+12:02:03.720 [main] DEBUG stepDefinations.LoginStep - code has reached given method
+12:02:08.551 [main] DEBUG stepDefinations.LoginStep - URL is launched
+12:02:08.585 [main] DEBUG stepDefinations.LoginStep - Maximized Happened
+12:02:15.672 [main] DEBUG stepDefinations.LoginStep - checkbox got clicked

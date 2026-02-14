@@ -1,0 +1,4 @@
+12:02:18.708 [main] DEBUG stepDefinations.LoginStep - price filter is selected
+12:02:21.832 [main] DEBUG stepDefinations.LoginStep - Dropdown is selectedAbove ₹70
+12:02:27.858 [main] DEBUG stepDefinations.LoginStep - ABOVE Started
+12:02:27.872 [main] DEBUG stepDefinations.LoginStep - ABOVE ENDED
